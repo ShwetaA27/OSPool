@@ -28,7 +28,7 @@ Runs `epiplatvs.c` many times with different parameters using HTCondor on OSPool
 
 - **`run.sh`** is the script that each individual job actually runs. It renames that job's trajectory file (for example, `P8_trajectory`) to the fixed name `trajectory` so `epiplatvs.c` can find it, calls `epi` with the 12 arguments, and then cleans up afterward
 
-- **`epipla.sub`** is the main HTCondor submit file. It tells HTCondor to (1) use `run.sh` as the job, (2) to run it inside the container, (3) to transfer in the correct trajectory file for each job based on that job's PHASE value, (4) to rename each job's output according to its own parameters (this is how I wanted it set up, but you can change it as needed— line 12: transfer_output_remaps), and (5) to queue one job for every row in `parameters.csv`
+- **`epipla.sub`** is the main HTCondor submit file. It tells HTCondor to (1) use `run.sh` as the job, (2) to run it inside the container, (3) to transfer in the correct trajectory file for each job based on that job's PHASE value, (4) to rename each job's output according to its own parameters (this is how I wanted it set up, but you can change it as needed- line 12: transfer_output_remaps), and (5) to queue one job for every row in `parameters.csv`
 
 - **`parameters.csv`** holds the parameter values for the whole sweep, with one row per job. Each row lists the values- scenario, seed, PHASE, mu, plab, plac, rec2new, rec2, Np0, REPS2, rec1, and x. It is best practice not to hard code any varying parameters and read them in as arguments, even if you don't expect to change it at all. The header/title row needs to be removed after parameters file is setup
 
