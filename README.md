@@ -36,14 +36,6 @@ Runs `epiplatvs.c` many times with different parameters using HTCondor on OSPool
 
 - **`P8_trajectory`, `P20_trajectory`,** and the other similarly named files are the trajectory files the simulation uses. The epipla.sub file transfers in the trajectory file matching each job's PHASE value, and run.sh renames it to `trajectory` for that run
 
-## Running the jobs
-
-```bash
-apptainer build epi.sif epipla.def     # 1. build container
-condor_submit epipla.sub               # 2. submit the jobs
-condor_q or condor_watch_q             # 3. check status summary or in real time
-```
-
 ## Generating `parameters.csv` with Python
 
 Hand-writing 10,000+ rows isn't practical and will result in errors. I use a python script that creates the parameters. Plan out your runs so that each row takes roughly 2 hours to run. For epiplatvs.c, I split my jobs into 20 seeds and averaged the results between them. The OSG support team highly recommend keeping individual runs below the 2 hour time limit
@@ -91,6 +83,14 @@ Rebuild the container every time `epiplatvs.c` changes- the container is a snaps
    ```
    This path (`/ospool/ap40/data/shweta.agarwal/`) is also where old `.sif` files accumulate- go there to clean up old and unused files
 4. Update `container_image` in `epipla.sub` to point at the new `.sif` filename.
+
+## Running the jobs
+
+```bash
+apptainer build epi.sif epipla.def     # 1. build container
+condor_submit epipla.sub               # 2. submit the jobs
+condor_q or condor_watch_q             # 3. check status summary or in real time
+```
 
 ## Useful commands
 
