@@ -52,7 +52,7 @@ df = pd.DataFrame(rows, columns=columns)
 
 # Save to CSV
 # No header needed for HTCondor's "queue ... from file", but keeping one
-# here makes the file easier to check. I remove it before starting the runs
+# here makes the file easier to check. I remove the "set" column and the header before starting the runs
 df.to_csv("parameters.csv", index=False)
 
 print(f"✅ Generated {len(df)} rows and saved to 'parameter_set_plab_1.5_plac0_mu0.5.csv'.")
