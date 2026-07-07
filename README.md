@@ -87,7 +87,7 @@ Rebuild the container every time `epiplatvs.c` changes- the container is a snaps
    ```bash
    mv epiplatvs_runs_epi_v2_4Jul_2026.sif /ospool/ap40/data/shweta.agarwal/
    ```
-   This path (`/ospool/ap40/data/shweta.agarwal/`) is also where old `.sif` files accumulate — go there to clean up unused ones.
+   This path (`/ospool/ap40/data/shweta.agarwal/`) is also where old `.sif` files accumulate- go there to clean up old and unused files
 4. Update `container_image` in `epipla.sub` to point at the new `.sif` filename.
 
 ## Useful commands
