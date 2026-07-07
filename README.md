@@ -70,7 +70,7 @@ Once jobs finish and outputs are collected under the folder structure `epiplatvs
 
 ## Building the container on OSPool
 
-Rebuild the container every time `epiplatvs.c` changes — the container is a snapshot and won't pick up new code on its own
+Rebuild the container every time `epiplatvs.c` changes- the container is a snapshot and won't pick up new code on its own
 
 1. Set up temp/cache directories before running Apptainer (do this once per session):
    ```bash
