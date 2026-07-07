@@ -1,5 +1,5 @@
-//this is part of the simulation setup for HTC. Complete code is not included but I have included how the arguments are read in from run.sh and parameters.csv file
-
+//this is part of the simulation setup for HTC. Complete code is not included but I have included 
+//how the arguments are read in from run.sh and parameters.csv file
 
 int main(int argc, char *argv[]) {
 	// Define and print input parameters
