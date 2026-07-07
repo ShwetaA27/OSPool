@@ -1,0 +1,17 @@
+Bootstrap: docker
+From: ubuntu:22.04
+
+%post
+        apt-get update && apt-get install -y \
+                build-essential \
+                gcc \
+                make \
+
+        mkdir -p /opt/epipla
+
+        gcc -Wall /opt/epipla/epiplatvs.c -o /opt/epipla/epi -lm
+
+%files
+        epiplatvs.c /opt/epipla/epiplatvs.c
+%environment
+        export PATH=/opt/epipla/:$PATH

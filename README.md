@@ -10,6 +10,8 @@
 
 5) Note that OSPool services are not private and your data can be accessed by other people (doesn't work for medical data etc.)
 
+6) Only part of the epiplatvs.c code is included to show setup. Trajectory files are not included
+
 # EpiPla — Simulation Sweep
 
 Runs `epiplatvs.c` many times with different parameters using HTCondor on OSPool. Instead of running one job on your laptop, HTCondor runs 10,000+ jobs in parallel across a shared computing pool, each inside a container so the environment is consistent
