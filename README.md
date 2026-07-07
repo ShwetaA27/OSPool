@@ -8,9 +8,9 @@
 
 4) Below, I'll share how my files are set up specifically for my MS Thesis "The Evolution of Regulatory Architectures Underlying Phenotypic Plasticity." This will vary depending on your code, but the overall format should be similar. If you run into issues, you can contact me at shwetaagarwal@unm.edu or reach out to OSG support at support@osg-htc.org
 
-5) Note that OSPool services are not private and your data can be accessed by other people (doesn't work for medical data etc.)
+5) Note that OSPool services are not private and your data can be accessed by other people (doesn't work for medical data etc)
 
-6) Only part of the epiplatvs.c code is included to show setup. Trajectory files are not included
+6) Only part of the epiplatvs.c code is included to show setup for arguments. Trajectory files are not included
 
 # EpiPla — Simulation Sweep
 
@@ -30,7 +30,7 @@ Runs `epiplatvs.c` many times with different parameters using HTCondor on OSPool
 
 - **`epipla.sub`** is the main HTCondor submit file. It tells HTCondor to (1) use `run.sh` as the job, (2) to run it inside the container, (3) to transfer in the correct trajectory file for each job based on that job's PHASE value, (4) to rename each job's output according to its own parameters (this is how I wanted it set up, but you can change it as needed — line 12: transfer_output_remaps), and (5) to queue one job for every row in `parameters.csv`
 
-- **`parameters.csv`** holds the parameter values for the whole sweep, with one row per job. Each row lists the values — scenario, seed, PHASE, mu, plab, plac, rec2new, rec2, Np0, REPS2, rec1, and x. It is best practice not to hard code any varying parameters and read them in as arguments, even if you don't expect to change it at all. The header/title row needs to be removed after parameters file is setup
+- **`parameters.csv`** holds the parameter values for the whole sweep, with one row per job. Each row lists the values- scenario, seed, PHASE, mu, plab, plac, rec2new, rec2, Np0, REPS2, rec1, and x. It is best practice not to hard code any varying parameters and read them in as arguments, even if you don't expect to change it at all. The header/title row needs to be removed after parameters file is setup
 
 - **`P8_trajectory`, `P20_trajectory`,** and the other similarly named files are the trajectory files the simulation uses. The epipla.sub file transfers in the trajectory file matching each job's PHASE value, and run.sh renames it to `trajectory` for that run
 
