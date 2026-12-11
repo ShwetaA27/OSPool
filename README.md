@@ -2,15 +2,17 @@
 
 1) Orientation to HTC, make an account for access, and roadmap: https://portal.osg-htc.org/documentation/overview/account_setup/registration-and-login/
 
-2) More tutorials under 'Materials'. If you attend the OSG School, they walk us through these materials. You can also keep an eye out for the 2026 OSG School website once they upload new materials: https://osg-htc.org/school-2026/
+2) More tutorials under 'Materials'. If you attend the OSG School, they walk us through these materials: https://osg-htc.org/school-2026/
 
-3) Support via email at support@osg-htc.org, or virtual hours usually offered weekly are great!: https://portal.osg-htc.org/documentation/support_and_training/support/getting-help-from-RCFs/
+3) This page has a lot of helpful examples: https://portal.osg-htc.org/documentation/
 
-4) Below, I'll share how my files are set up specifically for my MS Thesis "The Evolution of Regulatory Architectures Underlying Phenotypic Plasticity." This will vary depending on your code, but the overall format should be similar. If you run into issues, you can contact me at shwetaagarwal@unm.edu or reach out to OSG support at support@osg-htc.org
+4) Support via email at support@osg-htc.org, or virtual hours usually offered weekly are great!: https://portal.osg-htc.org/documentation/support_and_training/support/getting-help-from-RCFs/. You can sign up to be on the mailing list because they offer new training all the time and have a great team of facilitators
 
-5) Note that OSPool services are not private and your data can be accessed by other people (doesn't work for medical data etc)
+5) Below, I'll share how my files are set up specifically for my MS Thesis "The Evolution of Regulatory Architectures Underlying Phenotypic Plasticity." This will vary depending on your code, but the overall format should be similar. If you run into issues, you can contact me at shwetaagarwal@unm.edu or reach out to OSG support at support@osg-htc.org
 
-6) Only part of the epiplatvs.c code is included to show setup for arguments. Trajectory files are not included
+6) Note that OSPool services are not private and your data can be accessed by other people (doesn't work for medical data etc)
+
+7) Only part of the epiplatvs.c code is included to show setup for arguments. Trajectory files are not included
 
 # EpiPla — Simulation Sweep
 
