@@ -2,7 +2,7 @@
 
 1) Orientation to HTC, make an account for access, and roadmap: https://portal.osg-htc.org/documentation/overview/account_setup/registration-and-login/
 
-2) More tutorials under 'Materials'. If you attend the OSG School, they walk us through these materials. You can also keep an eye out for the 2026 OSG School website once they upload new materials: https://osg-htc.org/school-2025/
+2) More tutorials under 'Materials'. If you attend the OSG School, they walk us through these materials. You can also keep an eye out for the 2026 OSG School website once they upload new materials: https://osg-htc.org/school-2026/
 
 3) Support via email at support@osg-htc.org, or virtual hours usually offered weekly are great!: https://portal.osg-htc.org/documentation/support_and_training/support/getting-help-from-RCFs/
 
